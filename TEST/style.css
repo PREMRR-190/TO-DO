@@ -1,0 +1,56 @@
+*{
+    margin:0 ;
+    padding: 0;
+}
+nav{
+    background: black;
+    color: white;
+    padding: 15px;
+    
+}
+li,h1,ul{
+    display: inline;
+    padding-right: 15px;
+    
+
+}
+ul{
+    margin-left: 60%;
+}
+li{
+    color: gray; 
+    cursor: pointer;
+}
+li:hover{
+    color: white;
+}
+input{
+    margin: 60px;
+    width: 60%;
+    height: 30px;
+    text-align: center;
+}
+.box1{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width:220px ;
+    margin-left: 20px;
+}
+.box2{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width:220px ;
+    margin-left: 50px;
+}
+.box3{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width:220px ;
+    margin-left: 70px;
+}
